@@ -1,5 +1,7 @@
 # Rotina diária — "E Se...? Ciência" (roda na conversa principal com o Gabriel, desde 03/12)
 
+**EM STAND BY desde 09/12 (decisão do Gabriel): não gerar vídeos nem recriar lembretes até ele pedir para voltar. O vídeo dos aviões está renderizado em gerador/v3/avioes (falta só o som: flow ElevenLabs y1T2AHvor9UxxCZxnlCO).**
+
 O Gabriel pediu (03/12) para concentrar tudo numa conversa só. Por isso a rotina não é mais um "scheduled task" que abre
 uma sessão nova: todo dia às 7h43 chega um lembrete (send_later) NESTA conversa e você segue os passos abaixo aqui.
 Como ele está na mesma conversa, use SendUserMessage + PushNotification para as perguntas e espere a resposta aqui.
